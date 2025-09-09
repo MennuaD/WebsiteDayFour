@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mennua's Website</title>
+    <script>
+        function initialize(){
+            boroughSpots = document.getElementById("boroughSpots");
+            borough = document.getElementById("borough");
+        }
+
+        function findSpots(){
+            const boro = borough.value;
+
+            if (boro == "Brooklyn"){
+                boroughSpots.innerHTML = 
+                "Spots: <ol>  <li>Dekalb Market</li>" +
+                "  <li>Barclays Center</li> </ol>"
+            }else if(boro == "Queens"){
+                boroughSpots.innerHTML = 
+                "Spots: <ol>  <li>Buntopia</li>" +
+                "  <li>The Cliffs</li> </ol>"
+            }
+            
+        }
+
+
+    </script>
+</head>
+<body style ="background-color:#b48d37"  onload = "initialize();">
+    
+    <h2>Favorite NYC Spots</h2>
+       <a href="http://127.0.0.1:5500/skills.html" style="color:rgb(220, 20, 60)">Skills</a>
+    <a href="http://127.0.0.1:5500/favorites.html" style="color:rgb(220, 20, 60)">Hobbies</a>
+        <a href="http://127.0.0.1:5500/index.html" style="color:rgb(220, 20, 60)">Introduction</a>
+</body>
+<form>
+    <label for="borough">Borough:</label><br>
+    <input type="text" id="borough" name="borough"><br>
+    <hr />
+</form>
+<button onclick = "findSpots();">Find Spots</button>
+<p id = "boroughSpots"></p>
+<body>
+
+</body>
+
+</html>
